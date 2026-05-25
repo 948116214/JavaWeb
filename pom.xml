@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>SpringBoot</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <name>SpringBoot Parent</name>
+    <description>Parent project for Spring Boot modules</description>
+
+    <modules>
+        <!-- 可以添加现有的子模块 -->
+        <module>Mybatis_demo</module>
+        <module>springboot-web-01</module>
+        <module>springboot-web-quickstart</module>
+    </modules>
+</project>
